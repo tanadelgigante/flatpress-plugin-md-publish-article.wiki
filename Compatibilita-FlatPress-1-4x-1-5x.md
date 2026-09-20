@@ -20,7 +20,7 @@
 - **Verifica funzionale**: eseguita su **FlatPress 1.5.1** — checklist 10/10 (pannelli admin, upload `.md`, import da cartella, scheduling, immagini, categorie, Markdown→BBCode, index/RSS, sweep E_ALL senza warning/deprecation).
 - **Retrocompatibilità 1.4.x**: verificata per **confronto statico delle API** (firme identiche) e per il formato entry nativo comune: le entry scritte dal plugin sono lette senza errori dalle due major.
 - **Report di riferimento**: `test-manual/fp151-compat-report.md` (nel repo, **ignorato da git** — non incluso nei commit; disponibile localmente come riferimento).
-- **CI/CD**: la release v1.0.0 avviene via `workflow_dispatch job=release`; di conseguenza l'hit del workflow su push di tag (`refs/tags/v*`) non è esercitato in questa iterazione (darne atto nei criteri di chiusura).
+- **CI/CD**: la release **v1.0.0** è stata pubblicata via `workflow_dispatch job=release` (tag `v1.0.0` @ commit `28fe878`); di conseguenza l'hit del workflow su push di tag (`refs/tags/v*`) non è stato esercitato per questa release.
 
 ## Link correlati
 

@@ -30,9 +30,9 @@ L'import delle immagini non sovrascrive mai i file esistenti in `fp-content/imag
 
 PHP **8.x**: il plugin è testato con PHP 8.3 in locale e PHP 8.4 nel runner CI. Per FlatPress 1.5.x, Smarty 5 richiede l'estensione `mbstring`. Vedi [Installazione](Installazione).
 
-## Qual è la differenza tra le versioni 0.9 e 1.0?
+## Qual è la differenza tra le versioni 0.9, 1.0.0 e 1.0.1?
 
-La v1.0 porta il tag VERSION dinamico (`system_ver()` con fallback `fp-1.5.1`), la compatibilità verificata con 1.5.1, il gate CI `[skip-ci]` e il logging a livelli. Le entry legacy `fp-1.4.1` prodotte dalla v0.9 restano leggibili. Vedi il changelog in [Home](Home).
+La **v1.0.0** (prima release pubblicata) porta il tag VERSION dinamico (`system_ver()` con fallback `fp-1.5.1`), la compatibilità verificata con FlatPress 1.5.1, la robustezza `$_FILES` e il gate CI `[skip-ci]`. Il logging a livelli (opzione `log_level`) arriva invece con la **v1.0.1**. Le entry legacy `fp-1.4.1` prodotte dalla v0.9 restano leggibili. Vedi il changelog in [Home](Home).
 
 ## Dove trovo la guida tecnica su come si scrive un plugin FlatPress?
 

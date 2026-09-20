@@ -28,9 +28,11 @@ Il plugin è compatibile con **FlatPress 1.4.x** e **1.5.x**.
 
 ## Changelog semplificato
 
-- **v1.0** — versione corrente del plugin (header `plugin.publisharticle.php` → Version: 1.0; `version.ini` → `1.0.0-SNAPSHOT`):
+- **v1.0.0 — prima release pubblicata** (2026-09-20, tag `v1.0.0` @ commit `28fe878`; header `plugin.publisharticle.php` → Version: 1.0):
+  - compatibilità verificata con **FlatPress 1.5.1**, retrocompatibilità con 1.4.x;
   - tag VERSION dinamico: `system_ver()` con fallback `fp-1.5.1` (`FALLBACK_VERSION`) e override per-entry via frontmatter `version:`;
-  - compatibilità verificata con FlatPress 1.5.1, retrocompatibilità con 1.4.x;
-  - CI/CD con gate `[skip-ci]` (Opzione B);
-  - logging a livelli (opzione `log_level`).
-- **v0.9** — versione precedente (legacy): tag VERSION hardcoded `fp-1.4.1`; le entry legacy restano leggibili.
+  - robustezza nella gestione di `$_FILES`, correzione header plugin (`Version: 1.0`) e fix del testbed CI;
+  - CI/CD con gate `[skip-ci]` (Opzione B).
+  - La v1.0.0 **non include** la documentazione/logging della Fase 5 (pervengono con la v1.0.1).
+- **v1.0.1 — in arrivo** (già su `main`, soglia `1.0.1-SNAPSHOT`): gestione dei log tramite `publisharticle/PublishArticleLogger.php` (livelli DEBUG/INFO/WARN/ERROR/FATAL, opzione `log_level` dal pannello config, default `info`, output su `error_log()` con prefisso `[publisharticle]`); ampi commenti nel codice e README aggiornato.
+- **v0.9** — versione precedente (legacy, predecessore non pubblicato come release): tag VERSION hardcoded `fp-1.4.1`; le entry legacy restano leggibili.
