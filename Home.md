@@ -20,11 +20,11 @@ Il plugin è compatibile con **FlatPress 1.4.x** e **1.5.x**.
 
 ## Link utili
 
-- Repository: <https://repo.kenshiro.lab.tana/tanadelgigante/flatpress-plugin-md-publish-article>
-- README del plugin: <https://repo.kenshiro.lab.tana/tanadelgigante/flatpress-plugin-md-publish-article/src/branch/main/README.md>
+- Repository: <https://github.com/tanadelgigante/flatpress-plugin-md-publish-article>
+- README del plugin: <https://github.com/tanadelgigante/flatpress-plugin-md-publish-article/blob/main/README.md>
 - Documentazione in `docs/`:
-  - <https://repo.kenshiro.lab.tana/tanadelgigante/flatpress-plugin-md-publish-article/src/branch/main/docs/flatpress_plugin_docs.md> — guida "Creating a FlatPress Plugin"
-  - <https://repo.kenshiro.lab.tana/tanadelgigante/flatpress-plugin-md-publish-article/src/branch/main/docs/WORKPLAN.md> — piano di lavoro e decisioni D1-D5
+  - <https://github.com/tanadelgigante/flatpress-plugin-md-publish-article/blob/main/docs/flatpress_plugin_docs.md> — guida "Creating a FlatPress Plugin"
+  - <https://github.com/tanadelgigante/flatpress-plugin-md-publish-article/blob/main/docs/WORKPLAN.md> — piano di lavoro e decisioni D1-D5
 
 ## Changelog semplificato
 
